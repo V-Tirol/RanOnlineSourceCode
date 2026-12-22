@@ -11,6 +11,27 @@
 *.sln.docstates
 *.env
 
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+
+# IntelliSense
+*.ipch
+Browse.VC.db
+
+# Build outputs
+_Build/
+
+# Compiled libraries
+_Bin/Data/Lib_Client.lib
+_Bin/Data/Lib_ClientUI.lib
+
+# Debug files
+*.pdb
+*.ilk
+
 # User-specific files (MonoDevelop/Xamarin Studio)
 *.userprefs
 
